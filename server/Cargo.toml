@@ -7,3 +7,5 @@ edition = "2024"
 common = { path = ".."}
 bevy.workspace = true
 serde = { version = "1.0.204", features = ["derive"] }
+bevy_replicon.workspace = true
+bevy_replicon_renet2 = { workspace = true, features = ["server", "netcode", "native_transport"] }
