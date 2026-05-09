@@ -13,6 +13,7 @@ mod screens;
 mod theme;
 
 use bevy::{asset::AssetMetaCheck, prelude::*};
+use std::clone::Clone;
 
 fn main() -> AppExit {
     App::new().add_plugins(AppPlugin).run()
