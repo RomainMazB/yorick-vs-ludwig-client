@@ -1,13 +1,15 @@
 mod connexion;
+mod events;
 
 use bevy::log::LogPlugin;
 use bevy::prelude::*;
 use bevy::state::app::StatesPlugin;
 use crate::connexion::ServerSetupPlugin;
+use crate::events::EventsPlugin;
 
 fn main() {
     let mut app = create_app();
-    app.add_plugins((ServerSetupPlugin, LogPlugin::default()));
+    app.add_plugins((ServerSetupPlugin, LogPlugin::default(), EventsPlugin));
 
     app.run();
 }
